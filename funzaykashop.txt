@@ -1,12 +1,4 @@
-#profile-title: @FunZaykaShop
-#profile-update-interval: 1
-#profile-web-page-url: https://t.me/FunZaykaShop
-#support-url: https://t.me/FunZaykaShop
-#subscription-userinfo: upload=0; download=0; total=0; expire=1798761600
-vless://7fe363a0-c6e2-4609-9301-7a7d92ddb780@de.riotvpn.eu:8443?mode=multi&security=reality&encryption=none&pbk=sgFFdQvfeujBKh6g7N7klU_u0mKYlr800MFbko5FzUg&fp=chrome&type=grpc&serviceName=grpc-yandex&sni=ads.x5.ru&sid=e67fb918ed6b9ffb#🇩🇪 | DE | №1 | обход | @FUNZAYKASHOP
-vless://1da3b96e-55af-0012-9147-39e79074aaea@62.152.56.221:8443?encryption=none&type=grpc&security=reality&mode=gun&serviceName=/api&fp=firefox&sni=sfera.x5.ru&pbk=36F7ul7R68ih8TAKPfHnqEvw_23kWNgOXCrfQKK3MXQ&sid=3722621913893e97#🇬🇧 | GB | №1 | обход | @FUNZAYKASHOP
-vless://e438ed18-0208-4620-b7f4-56ba7045f397@147.45.99.249:443?flow=xtls-rprx-vision&encryption=none&type=tcp&security=reality&fp=firefox&sni=gb.sellflow.org&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#🇬🇧 | GB | №2 | обход | @FUNZAYKASHOP
-vless://e438ed18-0208-4620-b7f4-56ba7045f397@147.45.99.249:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=gb.sellflow.org&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#🇬🇧 | GB | №3 | обход | @FUNZAYKASHOP
+#subscription-userinfo: upload=0; download=0; total=0; expire=1798761602 #profile-title: ❄️ Мархи Дезал❄️ #profile-update-interval: 1 #support-url: https://t.me/HAKEOCH #announce: ВСЕМ ПРИВЕТ ОБХОДЫ ИСПОЛЬЗУЙТЕ ПРИ БЛОКИРОВОК ИНТЕРНЕТА ПОЖАЛУЙСТА 
 vless://6a02a47b-ebbf-4593-8460-558330c04189@se-modx.nodexphere.net:443?security=reality&encryption=none&pbk=zBMeyXgwFrSUKT60bU85vFEKWzcsprb7NtILQAezrgI&host=CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=se-modx.nodexphere.net#🇳🇱 | NL | №1 | обход | @FUNZAYKASHOP
 vless://6a02a47b-ebbf-4593-8460-558330c04189@se-modx.nodexphere.net:443?type=tcp&security=reality&fp=firefox&sni=se-modx.nodexphere.net&flow=xtls-rprx-vision&pbk=zBMeyXgwFrSUKT60bU85vFEKWzcsprb7NtILQAezrgI#🇳🇱 | NL | №2 | обход | @FUNZAYKASHOP
 vless://5f591c29-781a-47b2-bc3e-1011cebdf688@217.16.22.239:9444?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sid=&sni=max.ru&type=#🇳🇱 | NL | №3 | обход | @FUNZAYKASHOP
