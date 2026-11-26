@@ -1,9 +1,5 @@
 #profile-title: ꧁сунжа ово꧂
-#profile-update-interval: 1
-#subscription-auto-update-enable: 1
-#subscription-auto-update-open-enable: 1
-#subscription-userinfo: upload=0; download=0; total=0; expire=1798761600
+#profile-update-interval: 2
 #announce: base64:8J+VkCDQntCx0L3QvtCy0LvQtdC90L46IDIwMjYtMDUtMjYgMDk6NDIgVVRDCgrwn5OWINCY0L3RgdGC0YDRg9C60YbQuNGPINC/0L7QtNC60LvRjtGH0LXQvdC40Y86CjHvuI/ig6MgINCe0LHQvdC+0LLQuNGC0Ywg0L/QvtC00L/QuNGB0LrRgyAo8J+UhCkgfCAy77iP4oOjICDQn9C40L3QsyDRgdC10YDQstC10YDQvtCyICjwn5WSKQoz77iP4oOjICDQktGL0LHRgNCw0YLRjCDQsdGL0YHRgtGA0YvQuSAo0LzQtdC90YzRiNC1IG1zKSB8IDTvuI/ig6MgINCf0L7QtNC60LvRjtGH0LjRgtGM0YHRjyAo4pyFKQoK
-
 
 vless://7e760d89-a8f4-4a87-8f10-b4af28c61b7f@212.237.216.46:8443?flow=xtls-rprx-vision&encryption=none&security=tls&sni=fastcdn.intercom-home.online&alpn=h2&fp=firefox&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1
