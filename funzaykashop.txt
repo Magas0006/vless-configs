@@ -1,8 +1,6 @@
 #profile-title: @FunZaykaShop
 #profile-update-interval: 1
-#profile-web-page-url: https://t.me/FunZaykaShop
-#support-url: https://t.me/FunZaykaShop
-#subscription-userinfo: upload=0; download=0; total=0; expire=1798761600
+#subscription-userinfo: upload=0; download=0; total=0; expire=1798761602
 vless://6a02a47b-ebbf-4593-8460-558330c04189@se-modx.nodexphere.net:443?security=reality&encryption=none&pbk=zBMeyXgwFrSUKT60bU85vFEKWzcsprb7NtILQAezrgI&host=CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex-CryptoWessex&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=se-modx.nodexphere.net#🇳🇱 | NL | №1 | обход | @FUNZAYKASHOP
 vless://6a02a47b-ebbf-4593-8460-558330c04189@se-modx.nodexphere.net:443?type=tcp&security=reality&fp=firefox&sni=se-modx.nodexphere.net&flow=xtls-rprx-vision&pbk=zBMeyXgwFrSUKT60bU85vFEKWzcsprb7NtILQAezrgI#🇳🇱 | NL | №2 | обход | @FUNZAYKASHOP
 vless://5f591c29-781a-47b2-bc3e-1011cebdf688@217.16.22.239:9444?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sid=&sni=max.ru&type=#🇳🇱 | NL | №3 | обход | @FUNZAYKASHOP
